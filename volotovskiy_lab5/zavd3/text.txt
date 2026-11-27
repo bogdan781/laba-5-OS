@@ -1,0 +1,20 @@
+1. Learning a new language requires patience and daily practice. - Вивчення нової мови вимагає терпіння та щоденної практики.
+2. Many people prefer working from home because it saves commuting time. - Багато людей віддають перевагу роботі з дому, оскільки це економить час на дорогу.
+3. If the weather is sunny tomorrow, we will go hiking in the mountains. - Якщо завтра погода буде сонячною, ми підемо в похід у гори.
+4. She has been living in this city since she graduated from university. - Вона живе в цьому місті відтоді, як закінчила університет.
+5. Modern technology allows us to communicate with friends across the globe. - Сучасні технології дозволяють нам спілкуватися з друзями по всьому світу.
+6. You should back up your important files regularly to avoid losing data. - Тобі слід регулярно створювати резервні копії важливих файлів, щоб уникнути втрати даних.
+7. Although the task seemed difficult at first, we managed to finish it on time. - Хоча спочатку завдання здавалося складним, нам вдалося виконати його вчасно.
+8. Reading books in English helps to expand your vocabulary naturally. - Читання книг англійською допомагає природно розширити словниковий запас.
+9. The train had already left when we arrived at the central station. - Поїзд уже вирушив, коли ми прибули на центральний вокзал.
+10. Good time management is essential for balancing studies and personal life. - Вміння керувати часом є важливим для балансу між навчанням та особистим життям.
+11. Scientists are developing new ways to produce clean and renewable energy. - Вчені розробляють нові способи виробництва чистої та відновлюваної енергії.
+12. I would travel around the world if I had enough free time and money. - Я б подорожував світом, якби мав достатньо вільного часу та грошей.
+13. Regular physical exercise improves both your mood and overall health. - Регулярні фізичні вправи покращують як настрій, так і загальний стан здоров'я.
+14. Could you tell me how to get to the nearest underground station? - Не могли б ви підказати, як дістатися до найближчої станції метро?
+15. Companies are looking for employees who can solve problems creatively. - Компанії шукають працівників, які вміють творчо вирішувати проблеми.
+16. We decided to postpone the meeting until everyone returns from vacation. - Ми вирішили перенести зустріч, доки всі не повернуться з відпустки.
+17. Despite the heavy rain, the outdoor concert was not cancelled. - Попри сильний дощ, концерт просто неба не скасували.
+18. Using open-source software gives developers full control over their tools. - Використання програмного забезпечення з відкритим кодом дає розробникам повний контроль над інструментами.
+19. By the end of this year, I hope to complete all my programming courses. - До кінця цього року я сподіваюся завершити всі свої курси з програмування.
+20. Success usually comes to those who are willing to learn from their mistakes. - Успіх зазвичай приходить до тих, хто готовий вчитися на власних помилках.
